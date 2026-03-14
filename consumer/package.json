@@ -1,0 +1,25 @@
+{
+  "name": "event-tracker-consumer",
+  "version": "1.0.0",
+  "description": "Event-Driven User Activity Consumer Service",
+  "main": "src/worker.js",
+  "scripts": {
+    "start": "node src/worker.js",
+    "dev": "nodemon src/worker.js",
+    "test": "jest --runInBand --forceExit --detectOpenHandles",
+    "test:coverage": "jest --coverage --runInBand --forceExit --detectOpenHandles"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.3",
+    "mongoose": "^7.6.3"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.1"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": ["**/tests/**/*.test.js"],
+    "collectCoverageFrom": ["src/**/*.js"]
+  }
+}
